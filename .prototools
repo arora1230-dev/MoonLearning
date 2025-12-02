@@ -1,0 +1,5 @@
+moon = "1.41.7"
+proto = "0.54.0"
+
+[settings]
+auto-install = true

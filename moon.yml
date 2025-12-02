@@ -1,0 +1,9 @@
+id: workspace
+
+
+tasks:
+  deployTask:
+    toolchain:
+      - python
+      - node
+    command: python src/script.py

@@ -1,0 +1,12 @@
+$schema: "https://moonrepo.dev/schemas/toolchain.json"
+
+node:
+  version: "18.0.0"
+
+python:
+  version: "3.11.10"
+  rootVenvOnly: true
+  pip:
+    installArgs:
+      - "-i https://artifactory.cloud.zf-world.com/artifactory/api/pypi/azp037-pypi-virtual/simple"
+      - "--isolated"
