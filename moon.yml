@@ -2,8 +2,13 @@ id: workspace
 
 
 tasks:
+  deployTask2:
+    toolchain:
+      - python
+    command: python src/script2.py
+  
   deployTask:
     toolchain:
       - python
       - node
-    command: python src/script.py
+    command: python src/script2.py
