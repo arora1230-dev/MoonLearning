@@ -13,7 +13,7 @@
 
 ## Steps to Reproduce the Error
 
-1. Run `moon r deployTask` to execute the Python script.
+1. Run `moon r deployTask`
 2. Observe the error related to the 'requests' module not being found.
    Error
 
